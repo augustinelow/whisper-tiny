@@ -133,11 +133,14 @@
     47282,
     49146,
     50257,
+    50357,
+    50358,
     50359,
     50360,
     50361
   ],
-  "transformers_version": "4.27.2",
+  "torch_dtype": "float32",
+  "transformers_version": "4.29.2",
   "use_cache": true,
   "use_weighted_layer_sum": false,
   "vocab_size": 51864
