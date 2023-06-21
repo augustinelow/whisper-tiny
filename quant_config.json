@@ -1,0 +1,89 @@
+{
+    "per_channel": false,
+    "reduce_range": false,
+    "per_model_config": {
+        "encoder_model": {
+            "op_types": [
+                "Transpose",
+                "ReduceMean",
+                "Sub",
+                "Gather",
+                "Conv",
+                "Shape",
+                "Pow",
+                "MatMul",
+                "Div",
+                "Erf",
+                "Softmax",
+                "Reshape",
+                "Concat",
+                "Add",
+                "Unsqueeze",
+                "Constant",
+                "Mul",
+                "Sqrt"
+            ],
+            "weight_type": "QUInt8"
+        },
+        "decoder_model": {
+            "op_types": [
+                "ReduceMean",
+                "Sub",
+                "Pow",
+                "Cast",
+                "MatMul",
+                "Softmax",
+                "Where",
+                "Range",
+                "Equal",
+                "Less",
+                "Div",
+                "Erf",
+                "Expand",
+                "Concat",
+                "Mul",
+                "Sqrt",
+                "Transpose",
+                "Gather",
+                "Shape",
+                "ConstantOfShape",
+                "Slice",
+                "Squeeze",
+                "Reshape",
+                "Add",
+                "Unsqueeze",
+                "Constant"
+            ],
+            "weight_type": "QInt8"
+        },
+        "decoder_model_merged": {
+            "op_types": [
+                "If"
+            ],
+            "weight_type": "QInt8"
+        },
+        "decoder_with_past_model": {
+            "op_types": [
+                "ReduceMean",
+                "Gather",
+                "Sub",
+                "Transpose",
+                "Shape",
+                "Slice",
+                "Pow",
+                "MatMul",
+                "Div",
+                "Softmax",
+                "Erf",
+                "Reshape",
+                "Concat",
+                "Add",
+                "Unsqueeze",
+                "Constant",
+                "Mul",
+                "Sqrt"
+            ],
+            "weight_type": "QInt8"
+        }
+    }
+}
