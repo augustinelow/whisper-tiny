@@ -1,5 +1,6 @@
 ---
-library_name: "transformers.js"
+base_model: openai/whisper-tiny.en
+library_name: transformers.js
 ---
 
 
