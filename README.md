@@ -1,6 +1,7 @@
 ---
 base_model: openai/whisper-tiny.en
 library_name: transformers.js
+license: apache-2.0
 ---
 
 
